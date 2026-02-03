@@ -1,0 +1,25 @@
+# Python cache files
+*.pyc
+__pycache__/
+
+# Virtual environments
+env/
+venv/
+ENV/
+
+# Django database files
+*.sqlite3
+db.sqlite3
+
+# Static files (agar collectstatic se generate hote hain)
+staticfiles/
+media/
+
+# Logs
+*.log
+
+# IDE / Editor files
+.idea/
+*.iml
+.vscode/
+.DS_Store

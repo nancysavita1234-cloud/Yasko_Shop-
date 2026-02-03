@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>YaskoBattery</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- HEADER / NAVBAR -->
+<header>
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap;">
+        <h2>YaskoBattery</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/inverter/">Inverters , Batteries and Solar Pannel </a>
+            <a href="/shop/">Shop</a>
+            <a href="/contract/">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- DYNAMIC CONTENT -->
+{% block content %}
+{% endblock %}
+
+<!-- FOOTER -->
+<footer>
+    <p><strong>YaskoBattery</strong> – Trusted Power Solutions for Home & Business</p>
+    <p>📞 Call us: +91 9876543210 | ✉ Email: info@yaskobattery.com</p>
+    <p>🏢 123 Main Street, Your City, India</p>
+    <p>Follow us on
+        <a href="#" style="color:#38bdf8;">Facebook</a> |
+        <a href="#" style="color:#38bdf8;">Instagram</a>
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<div class="hero" style="
+    border-radius: 0 0 30px 30px;
+    height: 400px;
+    color: white;
+    background: url('{% static 'images/hero.jpg' %}') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+">
+
+    <!-- Optional overlay for readability -->
+    <div style="
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-color: rgba(0,0,0,0.3);
+        z-index: 1;
+        border-radius: 0 0 30px 30px;
+    "></div>
+
+    <!-- Text content top-left -->
+    <div style="
+        position: relative;
+        z-index: 2;
+        max-width: 600px;       /* text width */
+        margin: 20px;           /* spacing from top and left edges */
+        padding: 20px;
+        text-align: left;
+    ">
+        <h1 style="font-size: 78px; font-weight: 700; margin-bottom: 20px;">
+            Reliable Power Solutions
+        </h1>
+        <p style="font-size: 20px; font-weight: 600; line-height: 1.6;">
+            We provide high-quality inverters, batteries, solar panels, and accessories for uninterrupted power and energy efficiency.
+        </p>
+    </div>
+</div>
+
+
+<!-- CARDS SECTION -->
+<div class="container" style="padding:40px 20px; "> <!-- slightly reduced padding -->
+
+    <!-- Section heading -->
+    <div style="text-align:center; margin-bottom:0px;">
+        <h1 style="font-size:52px; font-weight:700; margin:0;">Our Products</h1>
+        <p style="font-size:28px; font-weight:500; margin-top:10px; color:#555;">
+            Explore our range of reliable power solutions
+        </p>
+    </div>
+
+    <div class="cards" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:30px;">
+
+        <!-- Card 1: Inverter -->
+        <div class="card" style="
+            border-radius:16px;
+            box-shadow:0 15px 35px rgba(0,0,0,0.08);
+            overflow:hidden;
+
+            transition: transform 0.3s, box-shadow 0.3s;
+            background:#f9f9f9;
+        ">
+            <img src="{% static 'images/inverter.jpg' %}" alt="Inverters" style="width:100%; height:180px; object-fit:cover;">
+            <div class="card-content" style="padding:15px;">
+                <h3 style="font-size:24px; font-weight:700; margin-bottom:8px;">Inverters</h3>
+                <p style="font-size:17px; font-weight:500; line-height:1.5; margin:0;">
+                    High-performance inverters that provide reliable power backup for homes and offices.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 2: Battery -->
+        <div class="card" style="
+            border-radius:16px;
+            box-shadow:0 15px 35px rgba(0,0,0,0.08);
+            overflow:hidden;
+            background:#f9f9f9;
+            transition: transform 0.3s, box-shadow 0.3s;
+
+        ">
+            <img src="{% static 'images/battery.jpg' %}" alt="Batteries" style="width:100%; height:180px; object-fit:cover;">
+            <div class="card-content" style="padding:15px;">
+                <h3 style="font-size:24px; font-weight:700; margin-bottom:8px;">Batteries</h3>
+                <p style="font-size:17px; font-weight:500; line-height:1.5; margin:0;">
+                    Durable and long-life batteries to keep your devices running smoothly with guaranteed backup.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 3: Solar Panels -->
+        <div class="card" style="
+            border-radius:16px;
+            box-shadow:0 15px 35px rgba(0,0,0,0.08);
+            overflow:hidden;
+            background:#f9f9f9;
+            transition: transform 0.3s, box-shadow 0.3s;
+        ">
+            <img src="{% static 'images/solar.jpg' %}" alt="Solar Panels" style="width:100%; height:180px; object-fit:cover;">
+            <div class="card-content" style="padding:15px;">
+                <h3 style="font-size:24px; font-weight:700; margin-bottom:8px;">Solar Panels</h3>
+                <p style="font-size:17px; font-weight:500; line-height:1.5; margin:0;">
+                    Energy-efficient solar panels for clean, sustainable power and cost savings for your home or business.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 4: Accessories -->
+        <div class="card" style="
+            border-radius:16px;
+            box-shadow:0 15px 35px rgba(0,0,0,0.08);
+            overflow:hidden;
+            background-color: #fdfdfd;
+            transition: transform 0.3s, box-shadow 0.3s;
+        ">
+            <img src="{% static 'images/other.jpg' %}" alt="Accessories" style="width:100%; height:180px; object-fit:cover;">
+            <div class="card-content" style="padding:15px;">
+                <h3 style="font-size:24px; font-weight:700; margin-bottom:8px;">Accessories</h3>
+                <p style="font-size:17px; font-weight:500; line-height:1.5; margin:0;">
+                    Cables, connectors, and all essential power accessories for smooth operation.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- TABLE SECTION -->
+<!-- TABLE SECTION -->
+
+<div class="container" style="
+    padding:20px 20px 40px;
+    background:#f9f9f9;  /* very light background */
+    border-radius:16px;
+">
+
+    <!-- Section Heading -->
+    <h2 style="
+        text-align:center;
+        margin-top:0;
+        margin-bottom:15px;
+        font-size:54px;
+        font-weight:700;
+    ">
+        Our Products & Features
+    </h2>
+
+    <table style="
+        width:100%;
+        border-collapse: separate;
+        border-spacing: 0 12px;
+        text-align:center;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        background:white;   /* table white rahe */
+    ">
+        <thead>
+            <tr style="background: transparent; color:#111;">
+                <th style="padding:12px 10px; font-size:18px; font-weight:700;">Product</th>
+                <th style="padding:12px 10px; font-size:18px; font-weight:700;">Description</th>
+                <th style="padding:12px 10px; font-size:18px; font-weight:700;">Warranty</th>
+                <th style="padding:12px 10px; font-size:18px; font-weight:700;">Special Feature</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td style="padding:12px;">Inverters</td>
+                <td style="padding:12px;">High-performance inverters for home & office</td>
+                <td style="padding:12px;">2 Years</td>
+                <td style="padding:12px;">24/7 Support</td>
+            </tr>
+            <tr>
+                <td style="padding:12px;">Batteries</td>
+                <td style="padding:12px;">Durable long-life batteries for backup</td>
+                <td style="padding:12px;">3 Years</td>
+                <td style="padding:12px;">Safe & Reliable</td>
+            </tr>
+            <tr>
+                <td style="padding:12px;">Solar Panels</td>
+                <td style="padding:12px;">Energy-efficient solar panels</td>
+                <td style="padding:12px;">5 Years</td>
+                <td style="padding:12px;">Eco-Friendly</td>
+            </tr>
+            <tr>
+                <td style="padding:12px;">Accessories</td>
+                <td style="padding:12px;">Cables, connectors, and power accessories</td>
+                <td style="padding:12px;">1 Year</td>
+                <td style="padding:12px;">High Quality</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}
